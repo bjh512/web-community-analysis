@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment
+.env
+web_comm_analysis/Lib/
+web_comm_analysis/Include/
+web_comm_analysis/Scripts/
+
+# Playwright
+pw-browser/
+
+# Database
+db.sqlite3
